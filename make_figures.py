@@ -227,8 +227,8 @@ fig.text(0.04, 0.745, "What ComEd homes pay per kWh", fontsize=12.5, color=TEXT,
 
 today = eia["all ComEd sales, avg GW"].iloc[-1]
 bars = [("All ComEd customers\ntoday (average)", today, BLUE)]
-short = {"Requests": "Requests in ComEd's\npipeline", "Exelon": "Exelon's \"high-\nprobability\" load",
-         "Signed": "Signed transmission\nagreements"}
+short = {"now": "Data centers in\nuse now (2026)", "high-probability data": "\"High-probability\"\ndata centers",
+         "plus future": "High-probability\nplus pipeline"}
 for _, r in dem.iterrows():
     lab = next(v for k, v in short.items() if k in r["what"])
     bars.append((lab, r.GW, ORANGE))
@@ -236,20 +236,20 @@ bars = [bars[0]] + sorted(bars[1:], key=lambda b: b[1])
 y = np.arange(len(bars))[::-1]
 for yi, (lab, gw, c) in zip(y, bars):
     a2.barh(yi, gw, height=0.62, color=c)
-    a2.text(gw + 0.5, yi, f"{gw:.1f} GW" if c == BLUE else f"{gw:.0f} GW" if gw == int(gw) else f"{gw:.1f} GW",
+    a2.text(gw + 0.5, yi, f"{gw:.1f} GW" if c == BLUE or gw != int(gw) else f"{gw:.0f} GW",
             va="center", fontsize=10, color=TEXT, fontweight="bold")
     a2.text(-0.6, yi, lab, va="center", ha="right", fontsize=9.5, color=TEXT, linespacing=1.25)
 a2.axvline(today, color=BLUE, lw=1, ls=(0, (3, 3)), alpha=0.8)
-a2.set_xlim(0, 33)
+a2.set_xlim(0, 28)
 a2.set_xticks([])
 a2.set_ylim(-0.6, len(bars) - 0.4)
-fig.text(0.48, 0.745, "Data center requests vs. all of ComEd", fontsize=12.5, color=TEXT, fontweight="bold")
-fig.text(0.04, 0.965, "Prices are rising, and the data center\nrequests dwarf what ComEd delivers today", fontsize=17,
+fig.text(0.48, 0.745, "Data centers at ComEd: now and lined up", fontsize=12.5, color=TEXT, fontweight="bold")
+fig.text(0.04, 0.965, "Prices are rising, and the data centers lined up\nat ComEd would outgrow its whole load today", fontsize=17,
          fontweight="bold", va="top", linespacing=1.2)
-fig.text(0.04, 0.84, "Price: residential customers who buy electricity from ComEd. Gigawatts: average power.",
+fig.text(0.04, 0.855, "Price: residential customers who buy electricity from ComEd, not adjusted for inflation.\nGigawatts: average power.",
          fontsize=10.5, color=SUB, va="top")
-footer(fig, "Data: U.S. Energy Information Administration, Form EIA-861, 2016-2025. Requests: Crain's Chicago "
-            "Business / Knight Frank;\nExelon Q3 2026 earnings; ComEd.", what="Chart")
+footer(fig, "Data: U.S. Energy Information Administration, Form EIA-861, 2016-2025. Data centers:\nExelon, Fall 2026 Investor "
+            "Presentation (December 2026); the 2026 figure is read from a chart.", what="Chart")
 fig.savefig(OUT / "power_dark.png", dpi=150, facecolor=BG)
 plt.close(fig)
 print("wrote", OUT / "power_dark.png")
@@ -262,7 +262,7 @@ fig.text(0.05, 0.84, "Who lives next to\nChicagoland's\ndata centers?", fontsize
          va="top", linespacing=1.15)
 near_people = int(blk[blk.dist <= NEAR].POP100.sum())
 fig.text(0.05, 0.46, f"About {round(near_people, -2):,} people live within {NEAR} m\nof one. And the power requests "
-         f"are\nalmost 3 times what ComEd delivers today.", fontsize=10, color=SUB, va="top", linespacing=1.5)
+         f"are\nmore than twice what ComEd delivers today.", fontsize=10, color=SUB, va="top", linespacing=1.5)
 fig.text(0.05, 0.04, "bergstromgis.com", fontsize=8, color=MUTED)
 fig.savefig(OUT / "hero_dark.png", dpi=150, facecolor=BG)
 plt.close(fig)

@@ -18,7 +18,7 @@ Data centers have been going up around O'Hare for years, and the AI boom has tur
 - **EPA's Facility Registry (FRS):** facilities coded as data centers (NAICS 5182) or named as one, most holding Illinois EPA **air permits**, which data centers need for their diesel backup generators.
 - **The state's Data Center Investment Program report (2025):** all 34 projects that got Illinois sales tax breaks, by town. It doesn't give addresses, so it's used for counts by town, not on the map.
 
-**Power** comes from the U.S. Energy Information Administration's utility survey (EIA-861) for ComEd's sales, customers and revenue, plus ComEd's and Exelon's public statements about data center requests (entered by hand below, with sources).
+**Power** comes from the U.S. Energy Information Administration's utility survey (EIA-861) for ComEd's sales, customers and revenue, plus Exelon's December 2026 investor presentation for data center load at ComEd (entered by hand below).
 
 **Who lives nearby** uses 2020 Census block populations and housing units, ACS 2020-2024 block group demographics, and the 2025-26 school locations from the measles project.
 
@@ -55,11 +55,13 @@ EIA_YEARS = range(2016, 2026)
 SCHOOLS = Path.home() / "measles-schools" / "data" / "schools_2025-26.gpkg"
 PULLED = "2026-12-14"
 UTM = 26916
-# ComEd / Exelon public figures on data center demand (gigawatts). Check each against its source before quoting.
+# Data center demand at ComEd (gigawatts), all from one Exelon investor slide.
+# The 0.8 GW in use now is read off the slide's bar chart (2026 year to date), so it's approximate.
+SRC = "Exelon, Fall 2026 Investor Presentation (December 2026), slide 27"
 DEMAND = pd.DataFrame([
-    ("Requests in ComEd's large-load pipeline (75+ projects)", 28.0, "Crain's Chicago Business / Knight Frank, 2026"),
-    ("Exelon's 'high-probability' data center load at ComEd", 9.0, "Exelon Q3 2026 earnings"),
-    ("Signed transmission service agreements", 6.5, "ComEd, 2026"),
+    ("Data center load in northern Illinois now (2026, read from chart)", 0.8, SRC),
+    ("ComEd high-probability data center load", 9.0, SRC),
+    ("ComEd high-probability load plus future pipeline", 23.0, SRC),
 ], columns=["what", "GW", "source"])
 # ------------------
 CENSUS_KEY = (Path.home() / ".census_api_key").read_text().strip()

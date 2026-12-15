@@ -16,6 +16,7 @@ Write-up: https://bergstromgis.com/work/data-centers.html
 | Average ComEd home, 2025 | 7,463 kWh a year (0.85 kW around the clock) |
 | ComEd bundled residential price, 2016 / 2025 | 12.2 / 17.7 cents per kWh |
 | All ComEd sales, 2025 average | 9.9 GW |
+| Data center load at ComEd: in use now / high-probability / plus pipeline | about 0.8 / 9 / 23 GW |
 
 ## Data
 
@@ -26,7 +27,7 @@ Write-up: https://bergstromgis.com/work/data-centers.html
 - **Income, race and ethnicity, renting, poverty:** American Community Survey 2020-2024 5-year estimates, by block group, via the Census API (needs a free key in `~/.census_api_key`).
 - **Schools:** the geocoded 2025-26 school file from [measles-schools](https://github.com/dulcetberg/measles-schools).
 - **ComEd customers, sales and prices:** U.S. EIA Form EIA-861, 2016 to 2025.
-- **Data center power requests (GW):** news reports and filings, entered by hand in the notebook with their sources.
+- **Data center load at ComEd (GW):** Exelon, Fall 2026 Investor Presentation (December 2026), slide 27, entered by hand in the notebook. The 2026 load in use is read from the slide's chart.
 
 The downloads aren't in this repo; the notebook fetches them.
 

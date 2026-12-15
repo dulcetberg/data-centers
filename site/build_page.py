@@ -26,7 +26,7 @@ FIG = ROOT / "figures"
 
 DESCRIPTION = ("About 50,500 people live within 500 m of a Chicagoland data center. Downtown, the neighbors are "
                "better off than the city; in the suburbs they are more Hispanic, more likely to rent and poorer. And the "
-               "data center power requests in ComEd's pipeline are 2.8 times what all its customers use today.")
+               "data center load lined up at ComEd is 2.3 times what all its customers use today.")
 OG_ALT = ("Dark map of nine Chicagoland counties with a blue dot for every data center campus, sized by building "
           "footprint. The biggest cluster is in Elk Grove Village near O'Hare, with more around Aurora, Northlake, "
           "downtown Chicago and DeKalb.")
@@ -52,10 +52,11 @@ FIGURES = {
     "[CHART: POWER]": ("power_dark.png", "03-power.webp", "",
         "Left: bar chart of the residential price per kilowatt-hour for customers who buy electricity from ComEd, "
         "12.2 cents in 2016, rising slowly to 16.5 cents in 2022, then 14.8, 15.2 and 17.7 cents in 2025. Right: "
-        "horizontal bars in gigawatts. All ComEd customers today average 9.9 gigawatts; signed transmission "
-        "agreements 6.5; Exelon's high-probability data center load 9; requests in ComEd's pipeline 28.",
-        "Prices from ComEd's yearly federal sales reports (EIA-861). The gigawatt figures are requests and "
-        "forecasts reported by Crain's Chicago Business / Knight Frank, Exelon and ComEd."),
+        "horizontal bars in gigawatts. All ComEd customers today average 9.9 gigawatts; data centers in use in "
+        "northern Illinois now, about 0.8; Exelon's high-probability data center load at ComEd 9; high-probability "
+        "plus future pipeline 23.",
+        "Prices from ComEd's yearly federal sales reports (EIA-861), not adjusted for inflation. Data center "
+        "figures from Exelon's December 2026 investor presentation; the 2026 load in use is read from a chart."),
 }
 
 STYLE = """<style>
@@ -85,7 +86,7 @@ STYLE = """<style>
 STATS = [("85", "Data center sites in nine counties, in 58 campuses"),
          ("50,500", "People living within 500 m of a data center building"),
          ("33% vs 22%", "Hispanic residents near suburban data centers, vs all the suburbs"),
-         ("2.8x", "Data center requests in ComEd's pipeline, vs all its sales today")]
+         ("2.3x", "Data center load lined up at ComEd, vs all its sales today")]
 
 
 # ---------- tiny Markdown subset ----------
