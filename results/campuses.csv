@@ -1,0 +1,59 @@
+campus,town,buildings,operators,footprint_m2,people within 500 m,homes within 500 m
+0,unincorporated,1,Equinix Llc,0.0,6.0,1.0
+1,Plano,1,Cyrusone Chi 11 Substation Mass Grading,0.0,22.0,2.0
+2,Aurora,1,Lincoln Rackhouse,6511.160157885671,247.0,85.0
+3,Aurora,3,CyrusOne,61511.80905761574,386.0,104.0
+4,Lisle,1,Centersquare,33537.154351408295,1606.0,819.0
+5,Aurora,1,CyrusOne,19765.579225601952,212.0,104.0
+6,Aurora,2,Edged,74679.35612734617,509.0,227.0
+7,Naperville,1,Northern Trust Data Center,0.0,0.0,0.0
+8,Naperville,1,NetSource,1515.9356195072792,466.0,236.0
+9,Downers Grove,1,Ensono Data Center,0.0,400.0,58.0
+10,Lombard,1,360 Tcs Llc,0.0,2236.0,1401.0
+11,West Chicago,2,"Colovore Llc, Proposed Data Center Ord-2",0.0,3.0,1.0
+12,DeKalb,1,Meta,52795.15891734373,8.0,1.0
+13,DeKalb,1,Meta,52794.322964068444,0.0,1.0
+14,DeKalb,1,Meta,29737.210081980233,0.0,0.0
+15,West Chicago,1,,1351.0261371577978,187.0,59.0
+16,Carol Stream,2,"Clop Carol Stream Il Llc, Village Of Carol Stream 10Mw Data Center",0.0,2.0,1.0
+17,Glendale Heights,1,Digital Data Center,0.0,1325.0,401.0
+18,Itasca,4,NTT,38468.80668696096,1114.0,632.0
+19,Hoffman Estates,1,Microsoft Hoffman Estates (Chi05) Data Center,0.0,79.0,29.0
+20,Hoffman Estates,2,"Compass Datacenters Ord I, Compass Datacenters Ord I Llc",0.0,0.0,0.0
+21,Grayslake,1,"T5@Chicago Iv, Lp",0.0,14.0,2.0
+22,unincorporated,1,UChicago Argonne LLC,1152.4893062717808,0.0,0.0
+23,Westmont,1,Equinix,4394.887876351611,590.0,329.0
+24,Wood Dale,1,Element Critical,4118.428861987708,458.0,140.0
+25,Wood Dale,2,"CyrusOne, Element Critical",13371.827504955387,256.0,106.0
+26,Itasca,1,Ntt Data Center To Tss 101,0.0,158.0,51.0
+27,Elk Grove Village,4,"Centersquare, Digital Realty",122615.15094509718,276.0,109.0
+28,Elk Grove Village,1,Skybox,16208.17038920842,47.0,22.0
+29,Elk Grove Village,7,"EdgeConneX, Equinix, Stream",82598.97163518253,0.0,0.0
+30,Elk Grove Village,1,Stack Infrastructure,28444.403264093846,6.0,1.0
+31,Elk Grove Village,1,EdgeConneX,7520.750913834724,0.0,0.0
+32,Elk Grove Village,1,,66841.69705733689,143.0,43.0
+33,Elk Grove Village,2,Prime Data Centers,20928.202913888286,869.0,293.0
+34,Elk Grove Village,4,"Microsoft, T5 Data Centers",52738.821870538035,2098.0,917.0
+35,Elk Grove Village,1,Cloud Hq Data Center,0.0,359.0,144.0
+36,Mount Prospect,1,Tur Ventures Llc,0.0,59.0,40.0
+37,Elk Grove Village,1,Aligned Data Centers Substation,0.0,0.0,0.0
+38,Elk Grove Village,1,Aligned Data Center,24106.00012959902,0.0,0.0
+39,Chicago,1,Quality Technology Services,26502.54717353243,373.0,163.0
+40,Chicago,1,Hydravault Llc,0.0,2585.0,1777.0
+41,Oak Brook,1,Clearblue Technologies/Oakbrook Inc,0.0,0.0,0.0
+42,Chicago,1,Iron Mountain,9843.668988093212,3193.0,1227.0
+43,Chicago,4,"Centersquare, Digital Realty, Equinix, Lakeside Technology Center",11990.244510018825,5235.0,3072.0
+44,Chicago,1,CoreSite,5734.760897459385,2754.0,867.0
+45,Chicago,1,Serverfarm,5237.694257648059,10.0,1.0
+46,Chicago,1,Alteredscale,0.0,501.0,290.0
+47,Chicago,1,Netrality,0.0,5518.0,4022.0
+48,Chicago,1,Digital Realty,844.0764280793912,8234.0,4543.0
+49,Chicago,1,CoreSite,0.0,2922.0,1538.0
+50,Chicago,1,West Monroe,0.0,1639.0,1044.0
+51,Northlake,2,Aligned,28764.61656030317,0.0,0.0
+52,Northlake,1,Microsoft,28481.220669719572,602.0,301.0
+53,Franklin Park,1,Digital Grand Avenue 3 Llc,0.0,486.0,182.0
+54,Franklin Park,1,Digital Realty,8370.997913346197,1353.0,508.0
+55,Northlake,1,,6344.918337378253,489.0,159.0
+56,unincorporated,1,Stream Data Centers,15197.770796018627,32.0,11.0
+57,Vernon Hills,1,VISA,5106.407589387387,423.0,122.0
